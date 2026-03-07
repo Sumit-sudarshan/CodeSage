@@ -21,13 +21,13 @@ This roadmap outlines the systematic development of **CodeSage**, a self-healing
 ## Phase 2: Memory & Retrieval System (Layer 4)
 **Goal:** Build the persistent memory architecture that allows the agent to learn and retrieve context.
 
-- [ ] Set up the PGVector extension in PostgreSQL.
-- [ ] Implement the shared embedding client using local `nomic-embed-text` via `sentence-transformers`.
-- [ ] **Episodic Memory:** Create tables and implement read/write operations for past issues and resolutions.
-- [ ] **Semantic Memory:** Create tables and implement read/write operations for codebase facts and patterns.
-- [ ] **Failure Memory:** Create tables and implement read/write operations for logging failed agent attempts.
-- [ ] Develop the standalone `scripts/embed_repo.py` to chunk and embed target repositories.
-- [ ] Develop the `scripts/seed_memory.py` script.
+- [x] Set up the PGVector extension in PostgreSQL.
+- [x] Implement the shared embedding client using local `nomic-embed-text` via `sentence-transformers`.
+- [x] **Episodic Memory:** Create tables and implement read/write operations for past issues and resolutions.
+- [x] **Semantic Memory:** Create tables and implement read/write operations for codebase facts and patterns.
+- [x] **Failure Memory:** Create tables and implement read/write operations for logging failed agent attempts.
+- [x] Develop the standalone `scripts/embed_repo.py` to chunk and embed target repositories.
+- [x] Develop the `scripts/seed_memory.py` script.
 
 ---
 
